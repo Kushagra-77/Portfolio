@@ -250,11 +250,19 @@ body::before{
 }
 .project-images img:hover{transform:scale(1.07);box-shadow:0 0 25px rgba(255,43,43,.8)}
 .project-images img:only-child{grid-column:1/-1}
-.project-header{display:flex;justify-content:space-between;margin-bottom:10px}
+.project-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .project-header h3{color:#ff2b2b}
 .status{font-size:10px;padding:4px 10px;border:1px solid}
 .completed{color:#00ff9c;border-color:#00ff9c}
 .progressing{color:#ffaa00;border-color:#ffaa00}
+.play-btn{
+    font-size:10px;padding:4px 12px;border:1px solid #00ff9c;
+    color:#00ff9c;text-decoration:none;transition:.3s;
+    display:inline-flex;align-items:center;gap:6px;
+    background:rgba(0,0,0,0.4);
+}
+.play-btn:hover{background:#00ff9c;color:black;box-shadow:0 0 15px rgba(0,255,156,0.6)}
+.play-btn i{font-size:8px}
 
 /* IMAGE MODAL */
 #imageModal{
@@ -671,9 +679,25 @@ body.modal-open * {
             </div>
             <div class="project-header">
                 <h3>Nightbound</h3>
-                <span class="status completed">COMPLETED</span>
+                <a href="https://kush-2803.itch.io/nightbound" target="_blank" class="play-btn">
+                    <i class="fa-solid fa-play"></i> PLAY GAME
+                </a>
             </div>
             <p>First-person horror maze escape game with zombies, time limits, and multiple difficulty levels.</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-images">
+                <img src="./rocket_boost_1.png">
+                <img src="./rocket_boost_2.png">
+            </div>
+            <div class="project-header">
+                <h3>Rocket Boost</h3>
+                <a href="https://kush-2803.itch.io/rocket-boost" target="_blank" class="play-btn">
+                    <i class="fa-solid fa-play"></i> PLAY GAME
+                </a>
+            </div>
+            <p>3D rocket navigation game with physics-based movement, obstacle avoidance, and progressive levels.</p>
         </div>
     </div>
     <div class="block" style="border-color:#ffaa00;color:#ffd27a">
