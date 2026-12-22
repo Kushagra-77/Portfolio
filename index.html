@@ -24,8 +24,8 @@ body.modal-open .crosshair{display:none;}
 
 body::before{
     content:"";
-    position:fix;
-    inset:0;    
+    position:fixed;
+    inset:0;
     background:rgba(0,0,0,0.65);
     z-index:-3;
 }
@@ -157,6 +157,7 @@ body::before{
     display:grid;grid-template-columns:repeat(4,1fr);
     gap:15px;margin-top:30px;
 }
+
 /* CONNECT FORM */
 .connect-box{
     margin-top:35px;
@@ -241,7 +242,11 @@ body::before{
 .skill-fill{height:100%;background:linear-gradient(90deg,#ff2b2b,#ff7a7a);width:var(--level)}
 
 /* PROJECTS */
-.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px
+}
 .project-card{background:rgba(0,0,0,.75);border:1px solid #ff2b2b;padding:15px}
 .project-images{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:15px}
 .project-images img{
@@ -284,11 +289,13 @@ a, button, input, textarea, select,
 a:hover, button:hover {
     cursor: none !important;
 }
+
 /* FIX CURSOR INSIDE IMAGE MODAL */
 body.modal-open,
 body.modal-open * {
     cursor: default !important;
 }
+
 /* ================= MOBILE OPTIMIZATION ================= */
 @media (max-width: 768px) {
 
@@ -351,6 +358,7 @@ body.modal-open * {
         text-align: center;
     }
 }
+
 /* ================= MOBILE ONLY FIX ================= */
 @media (hover: none) and (pointer: coarse) {
 
@@ -406,13 +414,6 @@ body.modal-open * {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    /* Bigger tap targets */
-    .action-btn,
-    .connect-send {
-        padding: 16px;
-        font-size: 14px;
-    }
-
     /* Images */
     .project-images img {
         height: 190px;
@@ -437,6 +438,7 @@ body.modal-open * {
         text-align: center;
     }
 }
+
 /* ===== MOBILE: SCALE EVERYTHING UP ===== */
 @media (hover: none) and (pointer: coarse) {
 
@@ -582,9 +584,8 @@ body.modal-open * {
 
     <div class="quick-actions">
         <a onclick="show('projects')" class="action-btn"><i class="fa-solid fa-gamepad"></i>PROJECTS</a>
-        <a href="Kushagra Resume.pdf" class="action-btn"><i class="fa-solid fa-file-lines"></i>RESUME</a>
+        <a href="Kushagra Latest Resume.pdf" class="action-btn"><i class="fa-solid fa-file-lines"></i>RESUME</a>
 
-        <!-- REAL LINKS ADDED -->
         <a href="https://github.com/Kushagra-77" target="_blank" class="action-btn">
             <i class="fa-brands fa-github"></i>GITHUB
         </a>
@@ -597,111 +598,138 @@ body.modal-open * {
 <div class="panel" id="skills">
     <h2>SKILL TREE</h2>
 
-<div class="skill-row" style="--level:90%">
-<span>Unity Engine (3D, URP, Physics, Animator)</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:90%">
+        <span>Unity Engine (3D, URP, Physics, Animator)</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:75%">
-<span>Gameplay Systems & AI</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:75%">
+        <span>Gameplay Systems & AI</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:70%">
-<span>Scene Management & UI Canvas</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:70%">
+        <span>Scene Management & UI Canvas</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:65%">
-<span>NavMesh & Pathfinding</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:65%">
+        <span>NavMesh & Pathfinding</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:60%">
-<span>Particle Systems</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:60%">
+        <span>Particle Systems</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:70%">
-<span>Performance Optimization</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:70%">
+        <span>Performance Optimization</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:85%">
-<span>C# Programming</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:85%">
+        <span>C# Programming</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:90%">
-<span>C++ Programming</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:90%">
+        <span>C++ Programming</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:60%">
-<span>C & SQL</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:60%">
+        <span>C & SQL</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:65%">
-<span>Blender (Game Assets & Optimization)</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:65%">
+        <span>Blender (Game Assets & Optimization)</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:55%">
-<span>Figma UI / HUD Prototyping</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:55%">
+        <span>Figma UI / HUD Prototyping</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:70%">
-<span>Git, GitHub & Version Control</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:70%">
+        <span>Git, GitHub & Version Control</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:75%">
-<span>Visual Studio / VS Code Debugging</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
+    <div class="skill-row" style="--level:75%">
+        <span>Visual Studio / VS Code Debugging</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 
-<div class="skill-row" style="--level:55%">
-<span>Firebase & MySQL</span>
-<div class="skill-bar"><div class="skill-fill"></div></div>
-</div>
-    
+    <div class="skill-row" style="--level:55%">
+        <span>Firebase & MySQL</span>
+        <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
 </div>
 
 <div class="panel" id="projects">
     <h2>PROJECTS</h2>
+
     <div class="project-grid">
+
+        <!-- NIGHTBOUND -->
         <div class="project-card">
             <div class="project-images">
-                <img src="./making of nhtbnd.png">
-                <img src="./finalgame.png">
+                <img src="./making of nhtbnd.png" alt="Nightbound development screenshot">
+                <img src="./finalgame.png" alt="Nightbound gameplay screenshot">
             </div>
+
             <div class="project-header">
                 <h3>Nightbound</h3>
                 <a href="https://kush-2803.itch.io/nightbound" target="_blank" class="play-btn">
                     <i class="fa-solid fa-play"></i> PLAY GAME
                 </a>
             </div>
+
             <p>First-person horror maze escape game with zombies, time limits, and multiple difficulty levels.</p>
         </div>
 
+        <!-- ROCKET BOOST -->
         <div class="project-card">
             <div class="project-images">
-                <img src="./RB 1.png">
-                <img src="./RB 2.png">
+                <img src="./RB 1.png" alt="Rocket Boost gameplay screenshot">
+                <img src="./RB 2.png" alt="Rocket Boost gameplay screenshot">
             </div>
+
             <div class="project-header">
                 <h3>Rocket Boost</h3>
                 <a href="https://kush-2803.itch.io/rocket-boost" target="_blank" class="play-btn">
                     <i class="fa-solid fa-play"></i> PLAY GAME
                 </a>
             </div>
+
             <p>3D rocket navigation game with physics-based movement, obstacle avoidance, and progressive levels.</p>
         </div>
-    </div>
-   
 
+        <!-- GALAXY STRIKE -->
+<div class="project-card">
+    <div class="project-images">
+        <img src="./Screenshot 2026-12-22 155942.png"
+             alt="Galaxy Strike gameplay screenshot">
+
+        <img src="./Screenshot 2026-12-22 160004.png"
+             alt="Galaxy Strike spaceship gameplay screenshot">
+    </div>
+
+    <div class="project-header">
+        <h3>Galaxy Strike</h3>
+        <a href="https://kush-2803.itch.io/galaxy-strike"
+           target="_blank" class="play-btn">
+            <i class="fa-solid fa-play"></i> PLAY GAME
+        </a>
+    </div>
+
+    <p>Unity spaceship action game featuring alien environments, enemy encounters, score tracking, and particle-system laser effects.</p>
+</div>
+
+    </div>
 </div>
 
 <div class="panel" id="education">
@@ -716,31 +744,27 @@ body.modal-open * {
     <div class="block">📧 kushyt2005@gmail.com</div>
     <div class="block">📱 9450293525</div>
     <div class="block">📍 Pune, Maharashtra</div>
-    <div class="connect-box">
-    <div class="connect-title">WANT TO CONNECT?</div>
-    <p class="connect-text">
-        Open to exciting roles and creative game development collaborations.
-Got an idea or a challenge? Let’s connect and level it up together.
-    </p>
 
     <div class="connect-box">
-     
+        <div class="connect-title">WANT TO CONNECT?</div>
 
-    <form class="connect-form" id="contactForm">
+        <p class="connect-text">
+            Open to exciting roles and creative game development collaborations.
+            Got an idea or a challenge? Let’s connect and level it up together.
+        </p>
 
-        <input type="text" name="name" placeholder="NAME" required>
-<input type="email" name="email" placeholder="EMAIL" required>
-<textarea name="message" rows="4" placeholder="Your MESSAGE"></textarea>
+        <div class="connect-box">
+            <form class="connect-form" id="contactForm">
+                <input type="text" name="name" placeholder="NAME" required>
+                <input type="email" name="email" placeholder="EMAIL" required>
+                <textarea name="message" rows="4" placeholder="Your MESSAGE"></textarea>
 
-
-        <button type="submit" class="connect-send">
-            <i class="fa-solid fa-paper-plane"></i> SEND MESSAGE
-        </button>
-    </form>
-</div>
-
-</div>
-
+                <button type="submit" class="connect-send">
+                    <i class="fa-solid fa-paper-plane"></i> SEND MESSAGE
+                </button>
+            </form>
+        </div>
+    </div>
 </div>
 
 <div class="footer">ENGINE : UNITY | MODE : CREATIVE</div>
@@ -763,6 +787,7 @@ function show(id){
 
 /* cursor + meteor */
 let cx=0,cy=0;
+
 document.addEventListener("mousemove", e => {
     if (document.body.classList.contains("modal-open")) return;
 
@@ -785,10 +810,10 @@ document.addEventListener("mousemove", e => {
     setTimeout(() => m.remove(), 600);
 });
 
-
 /* modal */
 const modal=document.getElementById("imageModal");
 const modalImg=document.getElementById("modalImg");
+
 document.querySelectorAll(".project-images img").forEach(img=>{
     img.onclick=()=>{
         modal.style.display="flex";
@@ -796,20 +821,25 @@ document.querySelectorAll(".project-images img").forEach(img=>{
         document.body.classList.add("modal-open");
     };
 });
+
 function closeModal(){
     modal.style.display="none";
     document.body.classList.remove("modal-open");
 }
+
 document.getElementById("closeModal").onclick=closeModal;
 modal.onclick=e=>{if(e.target===modal) closeModal();}
 document.addEventListener("keydown",e=>{if(e.key==="Escape") closeModal();});
 </script>
+
 <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
 <script>
 (function(){
     emailjs.init("_EVP5K3y3yNA1fqOj");
 })();
 </script>
+
 <script>
 document.getElementById("contactForm").addEventListener("submit", function(e){
     e.preventDefault();
